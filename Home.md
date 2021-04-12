@@ -63,7 +63,10 @@ Button as a Links
 </ol>  
 
 <h4>Informarme de los precios</h4>
-
+<footer>
+ 
+  <p><a href="mailto:prado@prado.com">prado@prado.com</a></p>
+</footer>
 
 
 
