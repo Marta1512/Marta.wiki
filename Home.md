@@ -24,14 +24,17 @@ lista ordenada tiene que ir a partir del 3 odenada
 **Enlace externo  que se abra una página nueva
 Enlace a una sección al footer que tiene que tener un id
 Enlace desactivado
-<!DOCTYPE html>
+!DOCTYPE html>
 <html>
 <head>
 <title>Page Title</title>
 </head>
 <body>
 
-<h1>VISITAR UN MUSEO MADRID</h1>
+<h1>VISITAR UN MUSEO EN MADRID</h1>
+<img src=https://www.hola.com/imagenes/viajes/20190517142257/guia-practica-museo-prado/0-680-930/museo-nacional-del-prado-madrid-t.jpg?filter=w600&filter=ds75></img>
+
+Button as a Links
 
 <h2>Saber que museo ir.</h2>
 <ul>
@@ -61,5 +64,9 @@ Enlace desactivado
 
 <h4>Informarme de los precios</h4>
 
+
+
+
 </body>
 </html>
+
