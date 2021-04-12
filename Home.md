@@ -20,7 +20,7 @@ Crear una página
 **encabezado de h1- h4**
 **lista desordenada y otra ordenada y anidar otra lista**
 
-**lista ordenada tiene que ir a partir del 3**
+lista ordenada tiene que ir a partir del 3 odenada
 **Enlace externo  que se abra una página nueva
 Enlace a una sección al footer que tiene que tener un id
 Enlace desactivado
