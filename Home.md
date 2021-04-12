@@ -65,7 +65,7 @@ Button as a Links
 <h4>Informarme de los precios</h4>
 <footer>
  
-  <p><a href="mailto:prado@prado.com">prado@prado.com</a></p>
+  <p><a href="mailto:prado@prado.com">prado@prado.com- llamar tfno 91 000-002-003</a></p>
 </footer>
 
 
