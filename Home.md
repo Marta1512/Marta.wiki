@@ -11,3 +11,19 @@
 
 
 <img src>
+```html
+´´´
+
+Crear una página
+
+<html>
+**encabezado de h1- h4**
+**lista desordenada y otra ordenada y anidar otra lista**
+
+**lista ordenada tiene que ir a partir del 3**
+**Enlace externo  que se abra una página nueva
+Enlace a una sección al footer que tiene que tener un id
+Enlace desactivado
+
+
+
