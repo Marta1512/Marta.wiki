@@ -24,6 +24,42 @@ lista ordenada tiene que ir a partir del 3 odenada
 **Enlace externo  que se abra una página nueva
 Enlace a una sección al footer que tiene que tener un id
 Enlace desactivado
+<!DOCTYPE html>
+<html>
+<head>
+<title>Page Title</title>
+</head>
+<body>
 
+<h1>VISITAR UN MUSEO MADRID</h1>
 
+<h2>Saber que museo ir.</h2>
+<ul>
+  <li>Ciencias</li>
+  <li>Historia</li>
+  <li>Tecnología</li>
+  <li>Pinacoteca</li>
+  <li>Arte moderno</li>
+</ul>
 
+<h3>Beneficios de visitar el museo.</h3>
+<ol>
+  <li>Me viene bien para mis trabajos</li>
+  <li>Me divierto</li>
+  <li>Para un día de lluvia</li>
+  <li>Es gratis los Sábados y Domingos: </li><dl>
+  <dt>Sábados tardes</dt>
+  <dd>- gratis para niños y mayores de 65años</dd>
+  <dt>Domingos</dt>
+  <dd>- mañanas para todos</dd>
+</dl>
+</ol>  
+<ol>
+  
+</ol>  
+</ol>  
+
+<h4>Informarme de los precios</h4>
+
+</body>
+</html>
