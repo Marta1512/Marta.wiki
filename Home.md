@@ -22,8 +22,9 @@ Crear una página
 
 lista ordenada tiene que ir a partir del 3 odenada
 **Enlace externo  que se abra una página nueva
-Enlace a una sección al footer que tiene que tener un id
-Enlace desactivado
+Enlace a una sección al footer que tiene que tener un id---- Enlace desactivado
+
+
 !DOCTYPE html>
 <html>
 <head>
@@ -65,7 +66,7 @@ Button as a Links
 <h4>Informarme de los precios</h4>
 <footer>
  
-  <p><a href="mailto:prado@prado.com">prado@prado.com- llamar tfno 91 000-002-003</a></p>
+  <p><a href="mailto:aytomadrid@madrid.com">aytomadrid@madrid.com- llamar tfno 91 000-002-003</a></p>
 </footer>
 
 
