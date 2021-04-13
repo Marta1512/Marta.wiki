@@ -20,7 +20,7 @@ crear tables and row
 	<caption> HORARIO DE CLASES</caption>
 		
 		
-	 <table style="width:100%">
+	 <table> style="width:100%"style="background-color:Tomato;">
   <tr>
 	  <th>DIA/HORA</th>
     <th>LUNES</th>
