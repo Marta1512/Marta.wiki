@@ -1,4 +1,7 @@
-CREAR ROW AND TABLE
+* CREAR ROW AND TABLE
+* COLDSPAN 
+
+
 <html>
 	<head>
 		
@@ -17,7 +20,6 @@ CREAR ROW AND TABLE
 	 
 <table id="t01">
 	<caption> HORARIO DE CLASES</caption>
-		
 		
 	 <table> style="width:100%"style="background-color:Tomato;">
   <tr>
@@ -61,7 +63,7 @@ CREAR ROW AND TABLE
   </tr>
 			  <tr>
 				  <td>12:00</td>
-    <td coldspan= >RECREO</td>
+    <td coldspan= "5">RECREO </td>
      
   </tr>  <tr>
     <td>12:30</td>
