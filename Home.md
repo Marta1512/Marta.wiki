@@ -41,7 +41,7 @@ Button as a Links
 <ul>
   <li>Ciencias</li>
   <li>Historia</li>
-  <li>Tecnología</li>
+  <li>Nuevas tecnologías</li>
   <li>Pinacoteca</li>
   <li>Arte moderno</li>
 </ul>
@@ -66,7 +66,7 @@ Button as a Links
 <h4>Informarme de los precios</h4>
 <footer>
  
-  <p><a href="mailto:aytomadrid@madrid.com">aytomadrid@madrid.com- llamar tfno 91 000-002-003</a></p>
+  <p><a href="mailto:aytomadrid@madrid.com">aytomadrid@madrid.com- llamar tfno 910004002</a></p>
 </footer>
 
 
