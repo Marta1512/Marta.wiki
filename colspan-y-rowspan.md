@@ -11,8 +11,7 @@
 			
 		</style>
 		<script type="text/javascript">
-			
-		</script>
+					</script>
 	</head>
 
 	<body>
@@ -91,6 +90,7 @@
 
 CREAR FORMS--- FORMULARIOS
 HTML FORMS
+
 
 
 
