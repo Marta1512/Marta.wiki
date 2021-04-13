@@ -14,9 +14,13 @@ crear tables and row
 	</head>
 
 	<body>
-	
+		
+	 
 <table id="t01">
-	
+	<caption> HORARIO DE CLASES</caption>
+		
+		
+	 <table style="width:100%">
   <tr>
 	  <th>DIA/HORA</th>
     <th>LUNES</th>
@@ -51,14 +55,14 @@ crear tables and row
 			  <tr>
 	 <td>11:15</td>
     <td>E.F</td>
-    <td>9Inglés</td>
+    <td>Inglés</td>
 	  <td>Lengua</td>
     <td>Alternativa</td>
     <td>Mates</td>  
   </tr>
 			  <tr>
 				  <td>12:00</td>
-    <td>RECREO</td>
+    <td coldspan= >RECREO</td>
      
   </tr>  <tr>
     <td>12:30</td>
