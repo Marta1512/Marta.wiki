@@ -1,5 +1,4 @@
-crear tables and row
-
+CREAR ROW AND TABLE
 <html>
 	<head>
 		
@@ -87,3 +86,11 @@ crear tables and row
 		
 	</body>
 </html>
+
+CREAR FORMS--- FORMULARIOS
+HTML FORMS
+
+
+
+
+
