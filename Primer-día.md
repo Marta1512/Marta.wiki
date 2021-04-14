@@ -1,21 +1,33 @@
 
 
 <html>
-# Día 12-4-21
+ Día 12-4-21
 
-* <p>bit.ly/Web Focyl. es igual a /github.com/ el mio es **Marta1512- correo martasalazar@gmail.com**</p>
-* <p>https://www.w3schools.com/html/></p>
-* <p>freecodecamp.org.español</p>
-* <p>deepl------ es traductor </p>
+<p>bit.ly/Web Focyl. es igual a /github.com/ el mio es **Marta1512- correo martasalazar@gmail.com**</p>
+<p>https://www.w3schools.com/html/></p>
+<p>freecodecamp.org.español</p>
+<p>deepl------ es traductor </p>
 <p>="background-color:honeydew;"> </p>
+htmlreference.io
+Wikipedia :es: - World Wide Web
+Wikipedia :es: - HTML
+https://html.spec.whatwg.org/multipage/ 
+https://html.spec.whatwg.org/dev/ 
+https://developer.mozilla.org/es
+https://developers.google.com/web
+tablesgeneratos.com
+Nota: el atributo con valores simples que no contengan espacios en blanco ASCII (o cualesquiera de los caracteres " ' ` = < >) pueden permanecer sin entrecomillar, pero se recomienda entrecomillar todos los valores de atributo, ya que esto hace que el código sea más consistente y comprensible.
 
+Anidar elementos
 
 <img src>
 ```html
 ´´´
 htmilreference.io
 
-Crear una página
+
+
+PRIMER EJERCICIO
 
 <html>
 **encabezado de h1- h4**
