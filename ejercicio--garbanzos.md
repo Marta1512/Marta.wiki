@@ -106,3 +106,18 @@ Refrigerate the finished hummus in a sealed container. You should be able to use
 		</body>
 		
 </html>
+---------------------
+Crear un documento HMTL, utilizando las etiquetas vista hasta el momento. Incluyendo:
+
+Los 6 tipos de encabezados
+Uno o varios párrafos, probando las diferentes etiquetas para modificar el texto
+Uno de los párrafos debe tener como fondo el color HoneyDew
+Un poema bien formateado
+Una cita positiva
+Diferentes enlaces con rutas absolutas pero con distintos targets
+<html>
+<head>
+</head>
+<body>
+</body>
+</html>
