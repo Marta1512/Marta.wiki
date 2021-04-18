@@ -71,12 +71,7 @@ Yes, you are right! As part of my post-doctorate work, I did study exotic tribal
 Yours sincerely,
 Dr Eleanor Gaye
 
-<a shref="University of Awesome motto: "Be awesome to each other." -- The memoirs of Bill S Preston, Esq </a>
-
-
-
-
-</head>
+<a shref="University of Awesome motto: "Be awesome to each other." -- The memoirs of Bill S Preston, Esq </a
 
 </html>
 				
