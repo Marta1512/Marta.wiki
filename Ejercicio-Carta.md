@@ -17,7 +17,7 @@ Miss Eileen Dover
 Dover, CT9 XXX
 UK
 
-
+<body>
 
 
 <h1>Re: Eileen Dover university application</h1>
@@ -73,6 +73,7 @@ Dr Eleanor Gaye
 
 <a shref="University of Awesome motto: "Be awesome to each other." -- The memoirs of Bill S Preston, Esq </a>
 </head>
+</body>
 </html>
 				
 Dr. Eleanor Gaye
