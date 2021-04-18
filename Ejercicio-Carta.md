@@ -16,7 +16,7 @@ Miss Eileen Dover
 4321 Cliff Top Edge
 Dover, CT9 XXX
 UK
-</head>
+
 
 
 
@@ -72,7 +72,7 @@ Yours sincerely,
 Dr Eleanor Gaye
 
 <a shref="University of Awesome motto: "Be awesome to each other." -- The memoirs of Bill S Preston, Esq </a>
-
+</head>
 </html>
 				
 Dr. Eleanor Gaye
