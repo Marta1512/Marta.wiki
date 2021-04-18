@@ -64,14 +64,14 @@ Yes, you are right! As part of my post-doctorate work, I did study exotic tribal
 <p>Before the Icelanders developed fire as a means of getting warm, they used to practice this dance, which involved huddling close together in a circle on the floor, and shuffling their bodies around in imperceptibly tiny, very rapid movements. One of my fellow students used to say that he thought this dance inspired modern styles such as Twerking.</p>
 
 <p>Arctic robot dance</p>
-<p>An interesting example of historic misinformation, English explorers in the 1960s believed to have discovered a new dance style characterized by "robotic", stilted movements, being practiced by inhabitants of Northern Alaska and Canada. Later on however it was discovered that they were just moving like this because they were really cold.<p>
+<p>An interesting example of historic misinformation, English explorers in the 1960s believed to have discovered a new dance style characterized by "robotic", stilted movements, being practiced by inhabitants of Northern Alaska and Canada. Later on however it was discovered that they were just moving like this because they were really cold.</p>
 
 <p>For more of my research, see my exotic dance research page.</p>
 
 Yours sincerely,
 Dr Eleanor Gaye
 
-<a shref="University of Awesome motto: "Be awesome to each other." -- The memoirs of Bill S Preston, Esq </a
+<a shref="University of Awesome motto: "Be awesome to each other." -- The memoirs of Bill S Preston, Esq </a>
 
 </html>
 				
