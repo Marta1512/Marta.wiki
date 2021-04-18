@@ -33,7 +33,7 @@ UK
 <li>First semester: 9 September 2016</li>
 <li>Second semester: 15 January 2017</li>
 <li>Third semester: 2 May 2017</li>
-<ol>
+<ul>
 
 <p>Please let me know if this is ok, and if so which start date you would prefer.</p>
 
